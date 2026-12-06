@@ -8,8 +8,12 @@ End-to-end implementation: dataset -> tokenization -> model -> training -> infer
 ## How it works
 (diagram + 3-5 sentences)
 
-## Quickstart
-(install + run commands)
+## Quickstart/ Setup
+1. Install PyTorch
+   command: py -m pip install torch
+2. Any text editor/code environment (VS Code used in this case)
+3. Download python extension on vs code and create a new python environment
+
 
 ## Results
 (table or chart)
